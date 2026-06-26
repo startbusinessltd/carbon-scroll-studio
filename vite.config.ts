@@ -8,8 +8,25 @@ import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
 // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
 // @cloudflare/vite-plugin builds from this — wrangler.jsonc main alone is insufficient.
+//
+// Port **5100** matches startbusinessltd-ui `environment.templateUrls.carbonScrollStudio` and
+// sb-operation-service seed `routingUri` `/landing/carbon-scroll-studio` (iframe loads this origin).
 export default defineConfig({
   tanstackStart: {
     server: { entry: "server" },
+  },
+  vite: {
+    server: {
+      port: 5100,
+      strictPort: true,
+      proxy: {
+        '/api': {
+          target: 'http://localhost:8013',
+          changeOrigin: true,
+          secure: false,
+        },
+      },
+    },
+    preview: { port: 5100, strictPort: true },
   },
 });

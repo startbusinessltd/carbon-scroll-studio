@@ -72,18 +72,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Obsidian Drive is a luxury automotive website showcasing models, performance, and brand story." },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Obsidian Drive is a luxury automotive website showcasing models, performance, and brand story." },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
-      { name: "twitter:site", content: "@Lovable" },
-      { name: "twitter:title", content: "Lovable App" },
-      { name: "twitter:description", content: "Obsidian Drive is a luxury automotive website showcasing models, performance, and brand story." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/84741854-c736-4d34-9e2e-d7c3f1ed6782/id-preview-61c8135a--eff4a393-691c-45e4-9e52-24a409c83088.lovable.app-1778653878044.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/84741854-c736-4d34-9e2e-d7c3f1ed6782/id-preview-61c8135a--eff4a393-691c-45e4-9e52-24a409c83088.lovable.app-1778653878044.png" },
+      { title: "Carbon Scroll Studio" },
+      { name: "description", content: "Template preview shell." },
     ],
     links: [
       {
